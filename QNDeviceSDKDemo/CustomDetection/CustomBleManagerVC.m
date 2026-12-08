@@ -7,7 +7,7 @@
 //
 
 #import "CustomBleManagerVC.h"
-#import "QNDeviceSDK.h"
+#import <QNSDK/QNDeviceSDK.h>
 #import "Masonry.h"
 #import "UIView+Toast.h"
 #import "QNBleDevice+Addition.h"

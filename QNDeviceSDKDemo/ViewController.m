@@ -9,7 +9,7 @@
 #import "ViewController.h"
 #import "PickerView.h"
 #import "DetectionViewController.h"
-#import "QNBleApi.h"
+#import <QNSDK/QNBleApi.h>
 #import "CustomBleManagerVC.h"
 
 @interface ViewController ()<PickerViewDelegate,UITextFieldDelegate>

@@ -7,7 +7,7 @@
 //
 
 #import "KitchenVC.h"
-#import "QNDeviceSDK.h"
+#import <QNSDK/QNDeviceSDK.h>
 
 @interface KitchenVC ()<QNBleDeviceDiscoveryListener>
 @property (weak, nonatomic) IBOutlet UILabel *macLabel;

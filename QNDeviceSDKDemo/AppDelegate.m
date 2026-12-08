@@ -7,7 +7,7 @@
 //
 
 #import "AppDelegate.h"
-#import "QNDeviceSDK.h"
+#import <QNSDK/QNDeviceSDK.h>
 #import "IQKeyboardManager.h"
 
 @interface AppDelegate ()

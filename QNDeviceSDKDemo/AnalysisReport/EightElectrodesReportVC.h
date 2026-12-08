@@ -7,8 +7,8 @@
 //
 
 #import <UIKit/UIKit.h>
-#import "QNUser.h"
-#import "QNConfig.h"
+#import <QNSDK/QNUser.h>
+#import <QNSDK/QNConfig.h>
 
 NS_ASSUME_NONNULL_BEGIN
 

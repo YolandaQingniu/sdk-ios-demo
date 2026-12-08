@@ -3,12 +3,11 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 48;
+	objectVersion = 56;
 	objects = {
 
 /* Begin PBXBuildFile section */
 		04A4208C235FFAE400716903 /* ScaleDataTargetTool.m in Sources */ = {isa = PBXBuildFile; fileRef = 04A4208B235FFAE400716903 /* ScaleDataTargetTool.m */; };
-		04BEB2C52320ED5F0068BF52 /* QNSDK.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D230F2212240847500DC01E9 /* QNSDK.framework */; };
 		1B09711F2361523200025284 /* KitchenVC.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B09711E2361523200025284 /* KitchenVC.m */; };
 		1B1350EE2417395600E94394 /* WspConfigVC.m in Sources */ = {isa = PBXBuildFile; fileRef = 1B1350EC2417395600E94394 /* WspConfigVC.m */; };
 		1B1350EF2417395600E94394 /* WspConfigVC.xib in Resources */ = {isa = PBXBuildFile; fileRef = 1B1350ED2417395600E94394 /* WspConfigVC.xib */; };
@@ -30,48 +29,6 @@
 		7E2641BE2693F19D005CB29B /* EightElectrodesReportVC.m in Sources */ = {isa = PBXBuildFile; fileRef = 7E2641BC2693F19D005CB29B /* EightElectrodesReportVC.m */; };
 		7E2641BF2693F19D005CB29B /* EightElectrodesReportVC.xib in Resources */ = {isa = PBXBuildFile; fileRef = 7E2641BD2693F19D005CB29B /* EightElectrodesReportVC.xib */; };
 		7E8C4CA028743CD40030A042 /* BleRulerVC.m in Sources */ = {isa = PBXBuildFile; fileRef = 7E8C4C9E28743CD40030A042 /* BleRulerVC.m */; };
-		7ECFF808269EB945007581D6 /* QNSDK.podspec in Resources */ = {isa = PBXBuildFile; fileRef = 7ECFF807269EB945007581D6 /* QNSDK.podspec */; };
-		9A944122308B60FE00BB7773 /* libQNDeviceSDK.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 9A944121308B60FE00BB7773 /* libQNDeviceSDK.a */; };
-		9A94414B308B610700BB7773 /* QNUser.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A944143308B610700BB7773 /* QNUser.h */; };
-		9A94414C308B610700BB7773 /* QNBleProtocolHandler.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A94412E308B610700BB7773 /* QNBleProtocolHandler.h */; };
-		9A94414D308B610700BB7773 /* QNUserScaleDataProtocol.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A944145308B610700BB7773 /* QNUserScaleDataProtocol.h */; };
-		9A94414E308B610700BB7773 /* QNWspScaleDataProtocol.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A944149308B610700BB7773 /* QNWspScaleDataProtocol.h */; };
-		9A94414F308B610700BB7773 /* QNBleBroadcastDevice.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A944124308B610700BB7773 /* QNBleBroadcastDevice.h */; };
-		9A944150308B610700BB7773 /* QNErrorCode.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A944136308B610700BB7773 /* QNErrorCode.h */; };
-		9A944151308B610700BB7773 /* QNSlimUserCurveData.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A944140308B610700BB7773 /* QNSlimUserCurveData.h */; };
-		9A944152308B610700BB7773 /* QNSlimVoiceConfig.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A944142308B610700BB7773 /* QNSlimVoiceConfig.h */; };
-		9A944153308B610700BB7773 /* QNBleProtocolDelegate.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A94412D308B610700BB7773 /* QNBleProtocolDelegate.h */; };
-		9A944154308B610700BB7773 /* QNBleStateProtocol.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A944132308B610700BB7773 /* QNBleStateProtocol.h */; };
-		9A944155308B610700BB7773 /* QNHeightDeviceFunction.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A944138308B610700BB7773 /* QNHeightDeviceFunction.h */; };
-		9A944156308B610700BB7773 /* QNSlimUserSlimConfig.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A944141308B610700BB7773 /* QNSlimUserSlimConfig.h */; };
-		9A944157308B610700BB7773 /* QNBleDevice.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A944126308B610700BB7773 /* QNBleDevice.h */; };
-		9A944158308B610700BB7773 /* QNBleKitchenProtocol.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A94412A308B610700BB7773 /* QNBleKitchenProtocol.h */; };
-		9A944159308B610700BB7773 /* QNBleRulerDevice.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A944130308B610700BB7773 /* QNBleRulerDevice.h */; };
-		9A94415A308B610700BB7773 /* QNBleRulerData.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A94412F308B610700BB7773 /* QNBleRulerData.h */; };
-		9A94415B308B610700BB7773 /* QNIndicateConfig.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A944139308B610700BB7773 /* QNIndicateConfig.h */; };
-		9A94415C308B610700BB7773 /* QNBleOTAProtocol.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A94412C308B610700BB7773 /* QNBleOTAProtocol.h */; };
-		9A94415D308B610700BB7773 /* QNLogProtocol.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A94413A308B610700BB7773 /* QNLogProtocol.h */; };
-		9A94415E308B610700BB7773 /* QNUserScaleConfig.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A944144308B610700BB7773 /* QNUserScaleConfig.h */; };
-		9A94415F308B610700BB7773 /* QNUtils.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A944146308B610700BB7773 /* QNUtils.h */; };
-		9A944160308B610700BB7773 /* QNScaleItemData.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A94413D308B610700BB7773 /* QNScaleItemData.h */; };
-		9A944161308B610700BB7773 /* QNWiFiConfig.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A944147308B610700BB7773 /* QNWiFiConfig.h */; };
-		9A944162308B610700BB7773 /* QNSlimDeviceConfig.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A94413F308B610700BB7773 /* QNSlimDeviceConfig.h */; };
-		9A944163308B610700BB7773 /* QNWspConfig.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A944148308B610700BB7773 /* QNWspConfig.h */; };
-		9A944164308B610700BB7773 /* QNBleDeviceDiscoveryProtocol.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A944127308B610700BB7773 /* QNBleDeviceDiscoveryProtocol.h */; };
-		9A944165308B610700BB7773 /* QNBleOTAConfig.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A94412B308B610700BB7773 /* QNBleOTAConfig.h */; };
-		9A944166308B610700BB7773 /* QNBleConnectionChangeProtocol.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A944125308B610700BB7773 /* QNBleConnectionChangeProtocol.h */; };
-		9A944167308B610700BB7773 /* QNBleRulerProtocol.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A944131308B610700BB7773 /* QNBleRulerProtocol.h */; };
-		9A944168308B610700BB7773 /* QNBleKitchenConfig.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A944128308B610700BB7773 /* QNBleKitchenConfig.h */; };
-		9A944169308B610700BB7773 /* QNCallBackConst.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A944133308B610700BB7773 /* QNCallBackConst.h */; };
-		9A94416A308B610700BB7773 /* QNConfig.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A944134308B610700BB7773 /* QNConfig.h */; };
-		9A94416B308B610700BB7773 /* QNBleApi.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A944123308B610700BB7773 /* QNBleApi.h */; };
-		9A94416C308B610700BB7773 /* QNBleKitchenDevice.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A944129308B610700BB7773 /* QNBleKitchenDevice.h */; };
-		9A94416D308B610700BB7773 /* QNDeviceSDK.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A944135308B610700BB7773 /* QNDeviceSDK.h */; };
-		9A94416E308B610700BB7773 /* QNHeightDeviceConfig.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A944137308B610700BB7773 /* QNHeightDeviceConfig.h */; };
-		9A94416F308B610700BB7773 /* QNScaleData.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A94413B308B610700BB7773 /* QNScaleData.h */; };
-		9A944170308B610700BB7773 /* QNScaleDataProtocol.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A94413C308B610700BB7773 /* QNScaleDataProtocol.h */; };
-		9A944171308B610700BB7773 /* QNScaleStoreData.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A94413E308B610700BB7773 /* QNScaleStoreData.h */; };
-		9A944172308B610700BB7773 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 9A94414A308B610700BB7773 /* README.md */; };
 		D2048A5220A6E15600D943BC /* 123456789.qn in Resources */ = {isa = PBXBuildFile; fileRef = D2048A5120A6E15600D943BC /* 123456789.qn */; };
 		D232D64C2004DE2D00AABD67 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = D232D64B2004DE2D00AABD67 /* AppDelegate.m */; };
 		D232D64F2004DE2D00AABD67 /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = D232D64E2004DE2D00AABD67 /* ViewController.m */; };
@@ -81,7 +38,6 @@
 		D232D65A2004DE2D00AABD67 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = D232D6592004DE2D00AABD67 /* main.m */; };
 		D244245F2271CD0400F63F35 /* WiFiTool.m in Sources */ = {isa = PBXBuildFile; fileRef = D244245E2271CD0400F63F35 /* WiFiTool.m */; };
 		D248DC5B22D85DF200DA046C /* NSTimer+YYAdd.m in Sources */ = {isa = PBXBuildFile; fileRef = D248DC5A22D85DF200DA046C /* NSTimer+YYAdd.m */; };
-		D2568166223237EB0049356E /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = D2568165223237EB0049356E /* README.md */; };
 		D2B9E98820723DEC0020C2B6 /* DetectionViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = D2B9E97C20723DEC0020C2B6 /* DetectionViewController.m */; };
 		D2B9E98920723DEC0020C2B6 /* ScaleDataCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = D2B9E97D20723DEC0020C2B6 /* ScaleDataCell.xib */; };
 		D2B9E98A20723DEC0020C2B6 /* DeviceTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = D2B9E98020723DEC0020C2B6 /* DeviceTableViewCell.xib */; };
@@ -104,16 +60,10 @@
 		F51389FD2EB9F15700851CC9 /* IQUITextFieldView+Additions.m in Sources */ = {isa = PBXBuildFile; fileRef = F51389D62EB9F15700851CC9 /* IQUITextFieldView+Additions.m */; };
 		F51389FE2EB9F15700851CC9 /* IQNSArray+Sort.m in Sources */ = {isa = PBXBuildFile; fileRef = F51389D22EB9F15700851CC9 /* IQNSArray+Sort.m */; };
 		F58271B82E6FC5D600AB6767 /* NSDate+ChangeExtension.m in Sources */ = {isa = PBXBuildFile; fileRef = F58271B72E6FC5D600AB6767 /* NSDate+ChangeExtension.m */; };
+		A95023901000000300000001 /* QNSDK in Frameworks */ = {isa = PBXBuildFile; productRef = A95023901000000200000001 /* QNSDK */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		1B85EA272477A3770017A3C1 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = D232D63F2004DE2D00AABD67 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = D230F2202240847500DC01E9;
-			remoteInfo = QNSDK;
-		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
@@ -164,51 +114,8 @@
 		7E8C4C9D28743CD40030A042 /* BleRulerVC.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BleRulerVC.h; sourceTree = "<group>"; };
 		7E8C4C9E28743CD40030A042 /* BleRulerVC.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BleRulerVC.m; sourceTree = "<group>"; };
 		7ECFF807269EB945007581D6 /* QNSDK.podspec */ = {isa = PBXFileReference; lastKnownFileType = text; path = QNSDK.podspec; sourceTree = SOURCE_ROOT; };
-		9A944121308B60FE00BB7773 /* libQNDeviceSDK.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; path = libQNDeviceSDK.a; sourceTree = "<group>"; };
-		9A944123308B610700BB7773 /* QNBleApi.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNBleApi.h; sourceTree = "<group>"; };
-		9A944124308B610700BB7773 /* QNBleBroadcastDevice.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNBleBroadcastDevice.h; sourceTree = "<group>"; };
-		9A944125308B610700BB7773 /* QNBleConnectionChangeProtocol.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNBleConnectionChangeProtocol.h; sourceTree = "<group>"; };
-		9A944126308B610700BB7773 /* QNBleDevice.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNBleDevice.h; sourceTree = "<group>"; };
-		9A944127308B610700BB7773 /* QNBleDeviceDiscoveryProtocol.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNBleDeviceDiscoveryProtocol.h; sourceTree = "<group>"; };
-		9A944128308B610700BB7773 /* QNBleKitchenConfig.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNBleKitchenConfig.h; sourceTree = "<group>"; };
-		9A944129308B610700BB7773 /* QNBleKitchenDevice.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNBleKitchenDevice.h; sourceTree = "<group>"; };
-		9A94412A308B610700BB7773 /* QNBleKitchenProtocol.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNBleKitchenProtocol.h; sourceTree = "<group>"; };
-		9A94412B308B610700BB7773 /* QNBleOTAConfig.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNBleOTAConfig.h; sourceTree = "<group>"; };
-		9A94412C308B610700BB7773 /* QNBleOTAProtocol.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNBleOTAProtocol.h; sourceTree = "<group>"; };
-		9A94412D308B610700BB7773 /* QNBleProtocolDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNBleProtocolDelegate.h; sourceTree = "<group>"; };
-		9A94412E308B610700BB7773 /* QNBleProtocolHandler.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNBleProtocolHandler.h; sourceTree = "<group>"; };
-		9A94412F308B610700BB7773 /* QNBleRulerData.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNBleRulerData.h; sourceTree = "<group>"; };
-		9A944130308B610700BB7773 /* QNBleRulerDevice.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNBleRulerDevice.h; sourceTree = "<group>"; };
-		9A944131308B610700BB7773 /* QNBleRulerProtocol.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNBleRulerProtocol.h; sourceTree = "<group>"; };
-		9A944132308B610700BB7773 /* QNBleStateProtocol.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNBleStateProtocol.h; sourceTree = "<group>"; };
-		9A944133308B610700BB7773 /* QNCallBackConst.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNCallBackConst.h; sourceTree = "<group>"; };
-		9A944134308B610700BB7773 /* QNConfig.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNConfig.h; sourceTree = "<group>"; };
-		9A944135308B610700BB7773 /* QNDeviceSDK.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNDeviceSDK.h; sourceTree = "<group>"; };
-		9A944136308B610700BB7773 /* QNErrorCode.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNErrorCode.h; sourceTree = "<group>"; };
-		9A944137308B610700BB7773 /* QNHeightDeviceConfig.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNHeightDeviceConfig.h; sourceTree = "<group>"; };
-		9A944138308B610700BB7773 /* QNHeightDeviceFunction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNHeightDeviceFunction.h; sourceTree = "<group>"; };
-		9A944139308B610700BB7773 /* QNIndicateConfig.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNIndicateConfig.h; sourceTree = "<group>"; };
-		9A94413A308B610700BB7773 /* QNLogProtocol.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNLogProtocol.h; sourceTree = "<group>"; };
-		9A94413B308B610700BB7773 /* QNScaleData.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNScaleData.h; sourceTree = "<group>"; };
-		9A94413C308B610700BB7773 /* QNScaleDataProtocol.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNScaleDataProtocol.h; sourceTree = "<group>"; };
-		9A94413D308B610700BB7773 /* QNScaleItemData.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNScaleItemData.h; sourceTree = "<group>"; };
-		9A94413E308B610700BB7773 /* QNScaleStoreData.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNScaleStoreData.h; sourceTree = "<group>"; };
-		9A94413F308B610700BB7773 /* QNSlimDeviceConfig.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNSlimDeviceConfig.h; sourceTree = "<group>"; };
-		9A944140308B610700BB7773 /* QNSlimUserCurveData.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNSlimUserCurveData.h; sourceTree = "<group>"; };
-		9A944141308B610700BB7773 /* QNSlimUserSlimConfig.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNSlimUserSlimConfig.h; sourceTree = "<group>"; };
-		9A944142308B610700BB7773 /* QNSlimVoiceConfig.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNSlimVoiceConfig.h; sourceTree = "<group>"; };
-		9A944143308B610700BB7773 /* QNUser.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNUser.h; sourceTree = "<group>"; };
-		9A944144308B610700BB7773 /* QNUserScaleConfig.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNUserScaleConfig.h; sourceTree = "<group>"; };
-		9A944145308B610700BB7773 /* QNUserScaleDataProtocol.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNUserScaleDataProtocol.h; sourceTree = "<group>"; };
-		9A944146308B610700BB7773 /* QNUtils.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNUtils.h; sourceTree = "<group>"; };
-		9A944147308B610700BB7773 /* QNWiFiConfig.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNWiFiConfig.h; sourceTree = "<group>"; };
-		9A944148308B610700BB7773 /* QNWspConfig.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNWspConfig.h; sourceTree = "<group>"; };
-		9A944149308B610700BB7773 /* QNWspScaleDataProtocol.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QNWspScaleDataProtocol.h; sourceTree = "<group>"; };
-		9A94414A308B610700BB7773 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		D2048A5120A6E15600D943BC /* 123456789.qn */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = 123456789.qn; sourceTree = "<group>"; };
-		D230F2212240847500DC01E9 /* QNSDK.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = QNSDK.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		D230F2242240847600DC01E9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		D232D6472004DE2D00AABD67 /* QNSDK 2.8.2.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "QNSDK 2.8.2.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D232D6472004DE2D00AABD67 /* QNDeviceSDKDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = QNDeviceSDKDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D232D64A2004DE2D00AABD67 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
 		D232D64B2004DE2D00AABD67 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
 		D232D64D2004DE2D00AABD67 /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
@@ -268,19 +175,11 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		D230F21E2240847500DC01E9 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				9A944122308B60FE00BB7773 /* libQNDeviceSDK.a in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		D232D6442004DE2D00AABD67 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				04BEB2C52320ED5F0068BF52 /* QNSDK.framework in Frameworks */,
+				A95023901000000300000001 /* QNSDK in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -359,68 +258,10 @@
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		D230F2222240847500DC01E9 /* QNSDK */ = {
-			isa = PBXGroup;
-			children = (
-				D230F22D224085C300DC01E9 /* SDK */,
-				D230F2242240847600DC01E9 /* Info.plist */,
-			);
-			path = QNSDK;
-			sourceTree = "<group>";
-		};
-		D230F22D224085C300DC01E9 /* SDK */ = {
-			isa = PBXGroup;
-			children = (
-				9A944121308B60FE00BB7773 /* libQNDeviceSDK.a */,
-				9A944123308B610700BB7773 /* QNBleApi.h */,
-				9A944124308B610700BB7773 /* QNBleBroadcastDevice.h */,
-				9A944125308B610700BB7773 /* QNBleConnectionChangeProtocol.h */,
-				9A944126308B610700BB7773 /* QNBleDevice.h */,
-				9A944127308B610700BB7773 /* QNBleDeviceDiscoveryProtocol.h */,
-				9A944128308B610700BB7773 /* QNBleKitchenConfig.h */,
-				9A944129308B610700BB7773 /* QNBleKitchenDevice.h */,
-				9A94412A308B610700BB7773 /* QNBleKitchenProtocol.h */,
-				9A94412B308B610700BB7773 /* QNBleOTAConfig.h */,
-				9A94412C308B610700BB7773 /* QNBleOTAProtocol.h */,
-				9A94412D308B610700BB7773 /* QNBleProtocolDelegate.h */,
-				9A94412E308B610700BB7773 /* QNBleProtocolHandler.h */,
-				9A94412F308B610700BB7773 /* QNBleRulerData.h */,
-				9A944130308B610700BB7773 /* QNBleRulerDevice.h */,
-				9A944131308B610700BB7773 /* QNBleRulerProtocol.h */,
-				9A944132308B610700BB7773 /* QNBleStateProtocol.h */,
-				9A944133308B610700BB7773 /* QNCallBackConst.h */,
-				9A944134308B610700BB7773 /* QNConfig.h */,
-				9A944135308B610700BB7773 /* QNDeviceSDK.h */,
-				9A944136308B610700BB7773 /* QNErrorCode.h */,
-				9A944137308B610700BB7773 /* QNHeightDeviceConfig.h */,
-				9A944138308B610700BB7773 /* QNHeightDeviceFunction.h */,
-				9A944139308B610700BB7773 /* QNIndicateConfig.h */,
-				9A94413A308B610700BB7773 /* QNLogProtocol.h */,
-				9A94413B308B610700BB7773 /* QNScaleData.h */,
-				9A94413C308B610700BB7773 /* QNScaleDataProtocol.h */,
-				9A94413D308B610700BB7773 /* QNScaleItemData.h */,
-				9A94413E308B610700BB7773 /* QNScaleStoreData.h */,
-				9A94413F308B610700BB7773 /* QNSlimDeviceConfig.h */,
-				9A944140308B610700BB7773 /* QNSlimUserCurveData.h */,
-				9A944141308B610700BB7773 /* QNSlimUserSlimConfig.h */,
-				9A944142308B610700BB7773 /* QNSlimVoiceConfig.h */,
-				9A944143308B610700BB7773 /* QNUser.h */,
-				9A944144308B610700BB7773 /* QNUserScaleConfig.h */,
-				9A944145308B610700BB7773 /* QNUserScaleDataProtocol.h */,
-				9A944146308B610700BB7773 /* QNUtils.h */,
-				9A944147308B610700BB7773 /* QNWiFiConfig.h */,
-				9A944148308B610700BB7773 /* QNWspConfig.h */,
-				9A944149308B610700BB7773 /* QNWspScaleDataProtocol.h */,
-				9A94414A308B610700BB7773 /* README.md */,
-			);
-			path = SDK;
-			sourceTree = "<group>";
-		};
 		D232D63E2004DE2D00AABD67 = {
 			isa = PBXGroup;
 			children = (
 				D232D6492004DE2D00AABD67 /* QNDeviceSDKDemo */,
-				D230F2222240847500DC01E9 /* QNSDK */,
 				D232D6482004DE2D00AABD67 /* Products */,
 				D21FD20C205FABD6006450BC /* Frameworks */,
 			);
@@ -429,8 +270,7 @@
 		D232D6482004DE2D00AABD67 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				D232D6472004DE2D00AABD67 /* QNSDK 2.8.2.app */,
-				D230F2212240847500DC01E9 /* QNSDK.framework */,
+				D232D6472004DE2D00AABD67 /* QNDeviceSDKDemo.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -572,73 +412,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXHeadersBuildPhase section */
-		D230F21C2240847500DC01E9 /* Headers */ = {
-			isa = PBXHeadersBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				9A94414B308B610700BB7773 /* QNUser.h in Headers */,
-				9A94414C308B610700BB7773 /* QNBleProtocolHandler.h in Headers */,
-				9A94414D308B610700BB7773 /* QNUserScaleDataProtocol.h in Headers */,
-				9A94414E308B610700BB7773 /* QNWspScaleDataProtocol.h in Headers */,
-				9A94414F308B610700BB7773 /* QNBleBroadcastDevice.h in Headers */,
-				9A944150308B610700BB7773 /* QNErrorCode.h in Headers */,
-				9A944151308B610700BB7773 /* QNSlimUserCurveData.h in Headers */,
-				9A944152308B610700BB7773 /* QNSlimVoiceConfig.h in Headers */,
-				9A944153308B610700BB7773 /* QNBleProtocolDelegate.h in Headers */,
-				9A944154308B610700BB7773 /* QNBleStateProtocol.h in Headers */,
-				9A944155308B610700BB7773 /* QNHeightDeviceFunction.h in Headers */,
-				9A944156308B610700BB7773 /* QNSlimUserSlimConfig.h in Headers */,
-				9A944157308B610700BB7773 /* QNBleDevice.h in Headers */,
-				9A944158308B610700BB7773 /* QNBleKitchenProtocol.h in Headers */,
-				9A944159308B610700BB7773 /* QNBleRulerDevice.h in Headers */,
-				9A94415A308B610700BB7773 /* QNBleRulerData.h in Headers */,
-				9A94415B308B610700BB7773 /* QNIndicateConfig.h in Headers */,
-				9A94415C308B610700BB7773 /* QNBleOTAProtocol.h in Headers */,
-				9A94415D308B610700BB7773 /* QNLogProtocol.h in Headers */,
-				9A94415E308B610700BB7773 /* QNUserScaleConfig.h in Headers */,
-				9A94415F308B610700BB7773 /* QNUtils.h in Headers */,
-				9A944160308B610700BB7773 /* QNScaleItemData.h in Headers */,
-				9A944161308B610700BB7773 /* QNWiFiConfig.h in Headers */,
-				9A944162308B610700BB7773 /* QNSlimDeviceConfig.h in Headers */,
-				9A944163308B610700BB7773 /* QNWspConfig.h in Headers */,
-				9A944164308B610700BB7773 /* QNBleDeviceDiscoveryProtocol.h in Headers */,
-				9A944165308B610700BB7773 /* QNBleOTAConfig.h in Headers */,
-				9A944166308B610700BB7773 /* QNBleConnectionChangeProtocol.h in Headers */,
-				9A944167308B610700BB7773 /* QNBleRulerProtocol.h in Headers */,
-				9A944168308B610700BB7773 /* QNBleKitchenConfig.h in Headers */,
-				9A944169308B610700BB7773 /* QNCallBackConst.h in Headers */,
-				9A94416A308B610700BB7773 /* QNConfig.h in Headers */,
-				9A94416B308B610700BB7773 /* QNBleApi.h in Headers */,
-				9A94416C308B610700BB7773 /* QNBleKitchenDevice.h in Headers */,
-				9A94416D308B610700BB7773 /* QNDeviceSDK.h in Headers */,
-				9A94416E308B610700BB7773 /* QNHeightDeviceConfig.h in Headers */,
-				9A94416F308B610700BB7773 /* QNScaleData.h in Headers */,
-				9A944170308B610700BB7773 /* QNScaleDataProtocol.h in Headers */,
-				9A944171308B610700BB7773 /* QNScaleStoreData.h in Headers */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXHeadersBuildPhase section */
 
 /* Begin PBXNativeTarget section */
-		D230F2202240847500DC01E9 /* QNSDK */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = D230F22A2240847600DC01E9 /* Build configuration list for PBXNativeTarget "QNSDK" */;
-			buildPhases = (
-				D230F21C2240847500DC01E9 /* Headers */,
-				D230F21D2240847500DC01E9 /* Sources */,
-				D230F21E2240847500DC01E9 /* Frameworks */,
-				D230F21F2240847500DC01E9 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			name = QNSDK;
-			productName = QNSDK;
-			productReference = D230F2212240847500DC01E9 /* QNSDK.framework */;
-			productType = "com.apple.product-type.framework";
-		};
 		D232D6462004DE2D00AABD67 /* QNDeviceSDKDemo */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = D232D65D2004DE2D00AABD67 /* Build configuration list for PBXNativeTarget "QNDeviceSDKDemo" */;
@@ -650,11 +426,13 @@
 			buildRules = (
 			);
 			dependencies = (
-				1B85EA282477A3770017A3C1 /* PBXTargetDependency */,
 			);
 			name = QNDeviceSDKDemo;
+			packageProductDependencies = (
+				A95023901000000200000001 /* QNSDK */,
+			);
 			productName = QNDeviceSDKDemo;
-			productReference = D232D6472004DE2D00AABD67 /* QNSDK 2.8.2.app */;
+			productReference = D232D6472004DE2D00AABD67 /* QNDeviceSDKDemo.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -666,10 +444,6 @@
 				LastUpgradeCheck = 0920;
 				ORGANIZATIONNAME = Yolanda;
 				TargetAttributes = {
-					D230F2202240847500DC01E9 = {
-						CreatedOnToolsVersion = 10.1;
-						ProvisioningStyle = Automatic;
-					};
 					D232D6462004DE2D00AABD67 = {
 						CreatedOnToolsVersion = 9.2;
 						LastSwiftMigration = 1320;
@@ -683,7 +457,7 @@
 				};
 			};
 			buildConfigurationList = D232D6422004DE2D00AABD67 /* Build configuration list for PBXProject "QNDeviceSDKDemo" */;
-			compatibilityVersion = "Xcode 8.0";
+			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -691,25 +465,19 @@
 				Base,
 			);
 			mainGroup = D232D63E2004DE2D00AABD67;
+			packageReferences = (
+				A95023901000000100000001 /* XCRemoteSwiftPackageReference "qn-sdk-ios" */,
+			);
 			productRefGroup = D232D6482004DE2D00AABD67 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				D232D6462004DE2D00AABD67 /* QNDeviceSDKDemo */,
-				D230F2202240847500DC01E9 /* QNSDK */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		D230F21F2240847500DC01E9 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				9A944172308B610700BB7773 /* README.md in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		D232D6452004DE2D00AABD67 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -724,8 +492,6 @@
 				7E04E16227D875880066AC91 /* test123456789.qn in Resources */,
 				D232D6522004DE2D00AABD67 /* Main.storyboard in Resources */,
 				D2048A5220A6E15600D943BC /* 123456789.qn in Resources */,
-				D2568166223237EB0049356E /* README.md in Resources */,
-				7ECFF808269EB945007581D6 /* QNSDK.podspec in Resources */,
 				D2B9E98A20723DEC0020C2B6 /* DeviceTableViewCell.xib in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -733,13 +499,6 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		D230F21D2240847500DC01E9 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		D232D6432004DE2D00AABD67 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -792,11 +551,6 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		1B85EA282477A3770017A3C1 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = D230F2202240847500DC01E9 /* QNSDK */;
-			targetProxy = 1B85EA272477A3770017A3C1 /* PBXContainerItemProxy */;
-		};
 /* End PBXTargetDependency section */
 
 /* Begin PBXVariantGroup section */
@@ -819,93 +573,6 @@
 /* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
-		D230F22B2240847600DC01E9 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CODE_SIGN_IDENTITY = "";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DEVELOPMENT_TEAM = 4NX335G8BX;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				INFOPLIST_FILE = QNSDK/Info.plist;
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				LIBRARY_SEARCH_PATHS = (
-					"$(inherited)",
-					"$(PROJECT_DIR)/QNSDK/SDK",
-					"$(PROJECT_DIR)/QNSDK/SDK/QNDeviceSDK/QNBLEModule/QNWspScaleModule",
-					"$(PROJECT_DIR)/QNSDK/SDK/QNDeviceSDK/QNBLEModule/QNAdvertScaleModule",
-					"$(PROJECT_DIR)/QNSDK/SDK/QNDeviceSDK/QNBLEModule/QNCentralModule",
-					"$(PROJECT_DIR)/QNSDK/SDK/QNDeviceSDK/QNBLEModule/QNPScaleModule",
-					"$(PROJECT_DIR)/QNSDK/SDK/QNDeviceSDK/QNBLEModule/QNHeightScaleModule",
-					"$(PROJECT_DIR)/QNSDK/SDK/QNDeviceSDK/AlgorithmTool",
-					"$(PROJECT_DIR)/QNSDK",
-				);
-				MACH_O_TYPE = staticlib;
-				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
-				MTL_FAST_MATH = YES;
-				ONLY_ACTIVE_ARCH = NO;
-				OTHER_CFLAGS = "-fembed-bitcode";
-				PRODUCT_BUNDLE_IDENTIFIER = Yolanda.QNSDK;
-				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
-				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALID_ARCHS = "arm64 armv7 armv7s arm64e x86_64";
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Debug;
-		};
-		D230F22C2240847600DC01E9 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CODE_SIGN_IDENTITY = "";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DEVELOPMENT_TEAM = 4NX335G8BX;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				INFOPLIST_FILE = QNSDK/Info.plist;
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				LIBRARY_SEARCH_PATHS = (
-					"$(inherited)",
-					"$(PROJECT_DIR)/QNSDK/SDK",
-					"$(PROJECT_DIR)/QNSDK/SDK/QNDeviceSDK/QNBLEModule/QNWspScaleModule",
-					"$(PROJECT_DIR)/QNSDK/SDK/QNDeviceSDK/QNBLEModule/QNAdvertScaleModule",
-					"$(PROJECT_DIR)/QNSDK/SDK/QNDeviceSDK/QNBLEModule/QNCentralModule",
-					"$(PROJECT_DIR)/QNSDK/SDK/QNDeviceSDK/QNBLEModule/QNPScaleModule",
-					"$(PROJECT_DIR)/QNSDK/SDK/QNDeviceSDK/QNBLEModule/QNHeightScaleModule",
-					"$(PROJECT_DIR)/QNSDK/SDK/QNDeviceSDK/AlgorithmTool",
-					"$(PROJECT_DIR)/QNSDK",
-				);
-				MACH_O_TYPE = staticlib;
-				MTL_FAST_MATH = YES;
-				ONLY_ACTIVE_ARCH = NO;
-				OTHER_CFLAGS = "-fembed-bitcode";
-				PRODUCT_BUNDLE_IDENTIFIER = Yolanda.QNSDK;
-				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
-				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALID_ARCHS = "arm64 armv7 armv7s arm64e x86_64";
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Release;
-		};
 		D232D65B2004DE2D00AABD67 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -1020,21 +687,15 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 4NX335G8BX;
-				ENABLE_BITCODE = YES;
 				FRAMEWORK_SEARCH_PATHS = "$(PROJECT_DIR)/QNDeviceSDKDemo";
 				HEADER_SEARCH_PATHS = "";
 				INFOPLIST_FILE = QNDeviceSDKDemo/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				LIBRARY_SEARCH_PATHS = (
-					"$(PROJECT_DIR)/QNSDK",
-					"$(PROJECT_DIR)/QNSDK/SDK",
-				);
-				MARKETING_VERSION = 2.38.0;
-				OTHER_LDFLAGS = "-ObjC";
+				MARKETING_VERSION = 2.39.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.qingniu.sdk.test;
-				PRODUCT_NAME = "QNSDK 2.8.2";
-				SWIFT_OBJC_BRIDGING_HEADER = "QNDeviceSDKDemo/Detection/QNDeviceSDKDemo-Bridging-Header.h";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = iphoneos;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -1051,21 +712,15 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 4NX335G8BX;
-				ENABLE_BITCODE = YES;
 				FRAMEWORK_SEARCH_PATHS = "$(PROJECT_DIR)/QNDeviceSDKDemo";
 				HEADER_SEARCH_PATHS = "";
 				INFOPLIST_FILE = QNDeviceSDKDemo/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				LIBRARY_SEARCH_PATHS = (
-					"$(PROJECT_DIR)/QNSDK",
-					"$(PROJECT_DIR)/QNSDK/SDK",
-				);
-				MARKETING_VERSION = 2.38.0;
-				OTHER_LDFLAGS = "-ObjC";
+				MARKETING_VERSION = 2.39.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.qingniu.sdk.test;
-				PRODUCT_NAME = "QNSDK 2.8.2";
-				SWIFT_OBJC_BRIDGING_HEADER = "QNDeviceSDKDemo/Detection/QNDeviceSDKDemo-Bridging-Header.h";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = iphoneos;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
@@ -1074,15 +729,6 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		D230F22A2240847600DC01E9 /* Build configuration list for PBXNativeTarget "QNSDK" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				D230F22B2240847600DC01E9 /* Debug */,
-				D230F22C2240847600DC01E9 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
 		D232D6422004DE2D00AABD67 /* Build configuration list for PBXProject "QNDeviceSDKDemo" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -1102,6 +748,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A95023901000000100000001 /* XCRemoteSwiftPackageReference "qn-sdk-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/YolandaQingniu/qn-sdk-ios.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.39.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A95023901000000200000001 /* QNSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A95023901000000100000001 /* XCRemoteSwiftPackageReference "qn-sdk-ios" */;
+			productName = QNSDK;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = D232D63F2004DE2D00AABD67 /* Project object */;
 }

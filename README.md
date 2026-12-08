@@ -1,24 +1,44 @@
-# 轻牛蓝牙iOS SDK 
+# 轻牛蓝牙iOS SDK Demo
+
+> **重要迁移说明（2.39.0 起）**：
+> - 因 CocoaPods 公共 Trunk 进入只读状态，自 `2.39.0` 起 SDK 二进制已迁移至独立分发仓库 **[YolandaQingniu/qn-sdk-ios](https://github.com/YolandaQingniu/qn-sdk-ios)**，统一通过 **Swift Package Manager**、**Carthage（`--use-xcframeworks`）** 及 **GitHub Releases 手动下载**发布（仅支持 iOS 真机 `arm64`，最低系统版本 **iOS 12.0+**）。
+> - 本仓库自 `2.39.0` 起作为纯 Demo 示例工程，直接通过 SPM 引入 `YolandaQingniu/qn-sdk-ios`；`2.38.0` 及更早历史版本 tag 保持不变，不影响历史客户继续使用。
 
 SDK的运行需要appid以及配置文件，商家在接入时可先使用轻牛提供的测试appid和测试配置文件，正式发布时必须向轻牛官方获取正式appid和配置文件
 
 ## 安装方式
 
-### cocoapods安装:
+### 2.39.0 及以上版本（推荐，动态 `QNSDK.xcframework`）
+
+详细步骤与版本发布见 **[YolandaQingniu/qn-sdk-ios](https://github.com/YolandaQingniu/qn-sdk-ios)**：
+
+- **Swift Package Manager（推荐）**：
+  - 在 Xcode 中选择 **File → Add Package Dependencies...**，输入 `https://github.com/YolandaQingniu/qn-sdk-ios.git`，添加产品 `QNSDK`。
+- **Carthage（0.38.0+）**：
+  - 在 `Cartfile` 中添加 `binary "https://raw.githubusercontent.com/YolandaQingniu/qn-sdk-ios/main/QNSDK.json" ~> 2.39.0`
+  - 执行 `carthage update --use-xcframeworks --platform iOS`
+  - 将 `Carthage/Build/QNSDK.xcframework` 拖入 **General → Frameworks, Libraries, and Embedded Content**，设为 **`Embed & Sign`**。
+- **手动集成**：
+  - 从 [qn-sdk-ios Releases](https://github.com/YolandaQingniu/qn-sdk-ios/releases) 下载 `QNSDK.xcframework.zip` 解压后拖入工程，主 App Target 设为 **`Embed & Sign`**。
+- 引入方式：Objective-C 使用 `#import <QNSDK/QNDeviceSDK.h>`（或 `@import QNSDK;`），Swift 使用 `import QNSDK`；动态库无需在主工程手动添加 `-ObjC`。
+
+### 2.38.0 及更早历史版本（静态库 `.a`）
+
+#### cocoapods安装:
 - 先安装Cocoapods；
 - 通过 pod repo update 更新QNSDK的cocoapods版本；
 - 在Podfile对应的target中，添加`pod 'QNSDK'`，并执行pod install；
 - 在项目中使用CocoaPods生成的.xcworkspace运行工程；
 - 在你的代码文件头引入头文件`#import <QNSDK/QNDeviceSDK.h>`
 
-### Carthage安装:
+#### Carthage安装:
 - 安装 Carthage；
 - 打开 Cartfile, 添加 `github "https://github.com/YolandaQingniu/sdk-ios-demo.git"`；
 - 打开命令行, cd 到你的 project 目录, 输入 carthage update；
 - 将 Carthage/Build/ 目录下的 `QNSDK.framework` 拖到你的项目工程配置的 Build Phases -> Linked Binary and Libraries 里面；
 - 在你的代码文件头引入头文件`#import <QNSDK/QNDeviceSDK.h>`
 
-### 手动安装:
+#### 手动安装:
 - 下载SDK安装包至工程
 - 引入SDK路径 【TARGETS】-> 【Build Setting】->【Search Paths】->【LibrarySearch Paths】中添加SDK路径
 - 配置链接器 【TARGETS】-> 【Build Setting】-> 【Linking】-> 【Other Linker Flags】中添加 `-ObjC`、`-all_load`、`-force_load [SDK路径]` 其中之一

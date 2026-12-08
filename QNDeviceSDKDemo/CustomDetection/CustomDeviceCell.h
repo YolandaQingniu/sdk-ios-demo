@@ -7,7 +7,7 @@
 //
 
 #import <UIKit/UIKit.h>
-#import "QNDeviceSDK.h"
+#import <QNSDK/QNDeviceSDK.h>
 
 NS_ASSUME_NONNULL_BEGIN
 

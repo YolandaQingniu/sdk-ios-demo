@@ -7,9 +7,9 @@
 //  外设信息cell 
 
 #import <UIKit/UIKit.h>
-#import "QNBleDevice.h"
-#import "QNBleBroadcastDevice.h"
-#import "QNBleKitchenDevice.h"
+#import <QNSDK/QNBleDevice.h>
+#import <QNSDK/QNBleBroadcastDevice.h>
+#import <QNSDK/QNBleKitchenDevice.h>
 
 @interface DeviceTableViewCell : UITableViewCell
 

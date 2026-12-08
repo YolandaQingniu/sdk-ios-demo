@@ -1,0 +1,15 @@
+{
+  "originHash" : "265b2291b6a0e12789177f3022db759211e9c577e3e1ce4eb2b40dbcc6ba6c39",
+  "pins" : [
+    {
+      "identity" : "qn-sdk-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/YolandaQingniu/qn-sdk-ios.git",
+      "state" : {
+        "revision" : "aa0b790e5aaf2f8b7554c91d935260583913ea49",
+        "version" : "2.39.0"
+      }
+    }
+  ],
+  "version" : 3
+}

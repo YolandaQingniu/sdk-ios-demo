@@ -8,7 +8,7 @@
 
 #import <Foundation/Foundation.h>
 #import "EightElectrodesReportVC.h"
-#import "QNScaleItemData.h"
+#import <QNSDK/QNScaleItemData.h>
 
 @interface NSDictionary (Extension)
 - (NSString *)toJsonStr;

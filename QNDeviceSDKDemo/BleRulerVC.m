@@ -7,7 +7,7 @@
 //
 
 #import "BleRulerVC.h"
-#import "QNDeviceSDK.h"
+#import <QNSDK/QNDeviceSDK.h>
 
 @interface BleRulerVC ()<QNBleStateListener,QNBleRulerListener>
 @property (weak, nonatomic) IBOutlet UILabel *macLabel;
